@@ -1,0 +1,11 @@
+[package]
+name = "cardputer-pda-core"
+description = "Hardware-independent editor and safe Markdown storage rules for Cardputer PDA"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+

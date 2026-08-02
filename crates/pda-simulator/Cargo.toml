@@ -1,0 +1,14 @@
+[package]
+name = "cardputer-pda-simulator"
+description = "Desktop CRUD harness for Cardputer PDA"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+cardputer-pda-core = { path = "../pda-core" }
+
+[lints]
+workspace = true
+

@@ -1,0 +1,9 @@
+/target/
+**/target/
+.embuild/
+sdkconfig
+sdkconfig.old
+sdcard/
+.env
+export-esp.sh
+.continue/

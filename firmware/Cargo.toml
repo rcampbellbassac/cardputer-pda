@@ -1,0 +1,20 @@
+[package]
+name = "cardputer-pda-firmware"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1"
+embedded-graphics = "0.8"
+esp-idf-hal = "0.45"
+esp-idf-svc = "0.51"
+log = "0.4"
+
+[build-dependencies]
+embuild = "0.33"
+
+[profile.release]
+opt-level = "s"
+lto = true
+

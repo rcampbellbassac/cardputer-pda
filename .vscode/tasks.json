@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Test core", "type": "shell", "command": "cargo test --workspace", "group": "test", "problemMatcher": ["$rustc"] },
+    { "label": "Check firmware", "type": "shell", "command": "zsh -lc 'source ~/export-esp.sh && cd firmware && cargo check'", "problemMatcher": ["$rustc"] },
+    { "label": "Flash and monitor", "type": "shell", "command": "zsh -lc 'source ~/export-esp.sh && cd firmware && cargo run --release'", "problemMatcher": ["$rustc"] }
+  ]
+}
+
