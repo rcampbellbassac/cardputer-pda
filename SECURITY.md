@@ -1,26 +1,31 @@
 # Security Policy
 
-## Supported Versions
-
-Only the latest version on the default branch is supported. There are no
-maintained older releases.
-
 ## Reporting a Vulnerability
 
-If you find a security vulnerability, please report it privately rather
-than opening a public issue.
+If you discover a security vulnerability affecting this project, please
+report it privately rather than opening a public issue:
 
-**Preferred: GitHub Private Vulnerability Reporting.** Go to this repository's
-**Security** tab → **Report a vulnerability**. This opens a private draft
-advisory visible only to the maintainer, so the issue isn't disclosed
-publicly before a fix is available.
+- Use GitHub's [private vulnerability reporting](https://github.com/rcampbellbassac/cardputer-pda/security/advisories/new)
+  for this repository.
+- If that isn't available to you, please contact the maintainer through
+  GitHub directly rather than filing a public issue.
 
-If that isn't available to you, contact the maintainer directly rather than
-filing a public issue.
+Please include as much detail as you can (steps to reproduce, potential
+impact, affected crate or firmware component) so we can investigate
+quickly. We'll acknowledge reports as soon as possible and keep you
+updated as we work on a fix.
 
-We'll acknowledge reports as promptly as we can and work on a fix. Since
-this is a small project maintained on a best-effort basis, please be patient
-— there's no formal SLA, but security reports are taken seriously and
-prioritized over other work.
+## Scope
 
-Thank you for helping keep this project and its users safe.
+This is a Rust firmware/notebook project for the M5Stack Cardputer
+(`crates/`, `firmware/`). Relevant reports are most likely to concern
+memory-safety issues, third-party crate dependencies (`Cargo.lock`), or
+firmware behavior that could be triggered by untrusted input (e.g. a
+malicious file loaded on-device). This isn't a networked service, so
+remote-exploitation scenarios are less likely than local/physical ones —
+still worth reporting either way.
+
+## Supported Version
+
+Security fixes are applied to the current version on the default branch.
+Older builds are not maintained.
